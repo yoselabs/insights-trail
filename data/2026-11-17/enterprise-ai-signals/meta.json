@@ -1,0 +1,21 @@
+{
+  "topic": "enterprise-ai-signals",
+  "date": "2026-11-17",
+  "coverage_pct": 57,
+  "total_urls": 29,
+  "sources": {
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "hackernews": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 29,
+    "web_jp": 0,
+    "web_cn": 0
+  },
+  "failed_sources": ["last30days_skill", "reddit", "x_twitter", "youtube", "hackernews", "tiktok", "instagram", "bluesky", "polymarket"],
+  "notes": "last30days skill returned 'Unknown skill' error; all research via WebSearch+WebFetch. Social/video/prediction market platforms not covered. JP/CN passes not needed per topic instructions. Web coverage is strong for hard signals (surveys, funding, case studies). Bluesky reported OK but not reachable due to skill failure."
+}
