@@ -1,0 +1,31 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-11-17",
+  "coverage_pct": 72,
+  "total_urls": 46,
+  "sources": {
+    "hackernews": 3,
+    "huggingface_papers": 7,
+    "huggingface_trending": 3,
+    "github_trending": 0,
+    "techmeme": 0,
+    "bluesky": 0,
+    "web_global": 29,
+    "web_jp": 4,
+    "web_cn": 5,
+    "reddit": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0
+  },
+  "failed_sources": [
+    "duckduckgo_html_captcha",
+    "reddit",
+    "openai_blog_403",
+    "zhihu_403",
+    "juejin_loading",
+    "last30days_skill_unavailable"
+  ],
+  "notes": "last30days skill unavailable (15th consecutive manual run); DuckDuckGo CAPTCHA-blocked (14th consecutive run); Reddit blocked persistent; OpenAI blog 403; Zhihu 3 pages 403; Juejin 1 page loading state. GPT-6.2 Astra High self-improvement threshold is dominant HN signal (598 pts). 7 paradigm-relevant HF papers today. GitHub/Techmeme zero paradigm-relevant."
+}
