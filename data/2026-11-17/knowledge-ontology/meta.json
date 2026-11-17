@@ -1,0 +1,21 @@
+{
+  "topic": "knowledge-ontology",
+  "date": "2026-11-17",
+  "coverage_pct": 82,
+  "total_urls": 54,
+  "sources": {
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "hackernews": 2,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_en": 38,
+    "web_jp": 7,
+    "web_cn": 6
+  },
+  "failed_sources": ["reddit", "x_twitter", "bluesky_viral"],
+  "notes": "last30days skill unavailable in this CI environment; manual sweep performed. DuckDuckGo HTML CAPTCHA-blocked for JP/CN; used native WebSearch instead. Reddit blocked by Anthropic crawler policy. Bluesky SOURCE HEALTH: OK but no viral posts Nov 14-17 retrieved. TikTok/Instagram not searched (low relevance). AML Cycle 2 results pending Nov 19. IJCKG 2026 starts Nov 19."
+}
