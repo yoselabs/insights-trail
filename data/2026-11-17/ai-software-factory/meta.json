@@ -1,0 +1,22 @@
+{
+  "topic": "ai-software-factory",
+  "date": "2026-11-17",
+  "coverage_pct": 72,
+  "total_urls": 61,
+  "sources": {
+    "hackernews": 1,
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "bluesky": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0,
+    "web_global": 42,
+    "web_jp": 10,
+    "web_cn": 9,
+    "arxiv": 7
+  },
+  "failed_sources": ["reddit", "x_twitter", "youtube", "bluesky", "tiktok", "instagram", "polymarket"],
+  "notes": "DuckDuckGo HTML returned CAPTCHA for JP/CN; used native-language WebSearch fallback. Bluesky OK per SOURCE HEALTH but no software-factory posts identified. Reddit/X/YouTube excluded per rules. HN front page scanned, no dedicated factory threads Nov 16-17. Major new items: Google exploit_agent (Nov 16), PortCon summit (Nov 17-18), Tessl launch, Islo $15M, Salesforce Agent Fabric evals, Google Agent Substrate CNCF donation, arXiv:2611.08285 failure prediction dead end."
+}
