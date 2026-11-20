@@ -1,0 +1,21 @@
+{
+  "topic": "open-models-geopolitics",
+  "date": "2026-11-20",
+  "coverage_pct": 78,
+  "total_urls": 59,
+  "sources": {
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "hackernews": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 1,
+    "web_global": 36,
+    "web_jp": 7,
+    "web_cn": 16
+  },
+  "failed_sources": [],
+  "notes": "DuckDuckGo HTML endpoint returned CAPTCHA for JP/ZH passes; JP/CN content reached via WebSearch in native languages + direct WebFetch where accessible. Zhihu Zhuanlan articles returned 403 on direct fetch; content via search snippets. BenchLM data from prior run + snippets. Reddit/X/YouTube/HN/TikTok not searched (excluded or out of scope). No major open-weight Chinese model releases Nov 17-20. Key new: Nvidia Democrats probe (Nov 20), BIS IFR published Nov 19 + Biden AI Diffusion Rule rescinded, DeepSeek V4 Pro retirement confirmed, Polymarket odds dropped 23-26% → ~10%, 900K chips to China Dec2025-May2026 confirmed."
+}
