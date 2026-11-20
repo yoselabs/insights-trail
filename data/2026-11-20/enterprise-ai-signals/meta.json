@@ -1,0 +1,21 @@
+{
+  "topic": "enterprise-ai-signals",
+  "date": "2026-11-20",
+  "coverage_pct": 62,
+  "total_urls": 38,
+  "sources": {
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "hackernews": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 38,
+    "web_jp": 0,
+    "web_cn": 0
+  },
+  "failed_sources": ["last30days_skill", "reddit", "x_twitter", "youtube", "hackernews", "tiktok", "instagram", "bluesky", "polymarket"],
+  "notes": "last30days skill unavailable (Unknown skill error, second consecutive run). JP/CN sweeps skipped per topic prompt. Web research strong: Anthropic IPO results (day 1+2), Nvidia Q3 $115.8B, PANW/Applied Compute $4.5B, Amazon/Decart $7.5B, DeepSeek $15B, AMD/World Labs $8.2B, Microsoft Ignite 2026 (Agent 365 + Entra Agent ID GA), plus 5 new surveys (Microsoft-IDC N=5200+, Stibo N=400, Prophet N=240, Schneider/Omdia, Lenovo N=1200). Bluesky reported OK in source health but not accessible due to skill failure. Social sentiment signals absent."
+}
