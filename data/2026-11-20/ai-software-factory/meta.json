@@ -1,0 +1,23 @@
+{
+  "topic": "ai-software-factory",
+  "date": "2026-11-20",
+  "coverage_pct": 74,
+  "total_urls": 67,
+  "sources": {
+    "reddit": 0,
+    "hackernews": 2,
+    "x_twitter": 0,
+    "youtube": 0,
+    "bluesky": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0,
+    "web_global": 28,
+    "web_jp": 9,
+    "web_cn": 9,
+    "arxiv": 9,
+    "stackoverflow_blog": 1
+  },
+  "failed_sources": [],
+  "notes": "DuckDuckGo HTML CAPTCHA for both JP and CN queries (same as 2026-11-17 run); WebSearch fallback worked well for both. No backends DOWN per SOURCE HEALTH. bluesky=OK but no factory-specific posts surfaced. Reddit/X/YouTube excluded per rules. Strong arXiv coverage (3 new Nov 2026 papers: SWE-CoWork, verification-agents, trajectory-interpretation). Key new signals: bencoding.com 'steering system as moat' essay series (Nov 2-16), Stack Overflow/O'Reilly factory dispatch (Nov 20), CN Juejin 7-failure-injection monitoring study, Zenn/miyan 3 failure modes + exit criteria, CN observability procurement jump #7→#3."
+}
