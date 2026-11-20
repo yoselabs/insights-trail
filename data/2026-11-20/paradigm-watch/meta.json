@@ -1,0 +1,19 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-11-20",
+  "coverage_pct": 76,
+  "total_urls": 58,
+  "sources": {
+    "hackernews": 3,
+    "huggingface_papers": 4,
+    "huggingface_trending": 4,
+    "github_trending": 0,
+    "techmeme": 1,
+    "bluesky": 0,
+    "web_global": 36,
+    "web_jp": 8,
+    "web_cn": 8
+  },
+  "failed_sources": ["reddit", "duckduckgo_html_captcha", "youtube", "tiktok", "instagram", "polymarket"],
+  "notes": "last30days skill unavailable (15th consecutive manual run). DuckDuckGo HTML CAPTCHA-blocked (15th consecutive). GRH proof (Alpöge+Claude) dominates HN rank 1 (1743 pts). Frostbite CPU (511 pts) and LLM self-rewriting (193 pts) both [new] threads. SenseNova-Loop-9B confirms commercial looped transformer deployment. Zhihu 403 on some direct fetches; content from snippets. Frostbite RTL not open-sourced (pre-silicon only). GRH proof mechanically Lean-verified but broader peer review pending."
+}
