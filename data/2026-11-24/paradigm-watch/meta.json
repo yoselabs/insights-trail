@@ -1,0 +1,36 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-11-24",
+  "coverage_pct": 72,
+  "total_urls": 58,
+  "sources": {
+    "hackernews": 2,
+    "huggingface_papers": 4,
+    "huggingface_models": 3,
+    "github_trending": 0,
+    "techmeme": 0,
+    "reddit": 0,
+    "bluesky": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0,
+    "web_global": 36,
+    "web_jp": 10,
+    "web_cn": 8
+  },
+  "failed_sources": [
+    "last30days_skill",
+    "duckduckgo_html",
+    "reddit",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "polymarket",
+    "bluesky_not_swept",
+    "zhihu_direct_fetch_403",
+    "juejin_direct_fetch_blocked",
+    "techmeme_no_ai_stories"
+  ],
+  "notes": "last30days skill unavailable (16th consecutive run). DuckDuckGo HTML CAPTCHA-blocked (16th run). JP/CN passes via WebSearch in Japanese/Chinese + direct page fetches. Main story: Loop Transformer commercial wave (Inkling-2-Mini HN ~1477 pts, HF 5750 upvotes; GLM-5.4 HN ~1097 pts). GPT-6.2 Astra Smoktunowicz proof with novel strategy. WeightCode/Self-WSP/WeightLoop WSP wave. New thread: Motion Mamba 2.0 (Mamba SSM deployed on physical Unitree G1 humanoid). Techmeme dominated by Nvidia/Huang political scandal — zero AI research stories today. GLM-5.4 official benchmarks not published; treat numbers as provisional."
+}
