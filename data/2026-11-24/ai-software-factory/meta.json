@@ -1,0 +1,24 @@
+{
+  "topic": "ai-software-factory",
+  "date": "2026-11-24",
+  "coverage_pct": 76,
+  "total_urls": 87,
+  "sources": {
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "hackernews": 2,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 29,
+    "web_jp": 8,
+    "web_cn": 7,
+    "arxiv": 12,
+    "se_ai_bulletin": 1,
+    "ai_agent_news_weekly": 1
+  },
+  "failed_sources": ["reddit", "x_twitter", "youtube", "bluesky", "tiktok", "instagram", "polymarket"],
+  "notes": "DuckDuckGo HTML CAPTCHA for JP/CN; fell back to WebSearch in native languages. Reddit/X/YouTube excluded per rules. Bluesky OK per SOURCE HEALTH but no posts surfaced for this topic. Major new findings: Google Semantic Governance Policies (AgentDojo 48.7%→0.9%); arXiv:2611.03555 MCP cross-framework 22.9% vulnerable/no framework defense; arXiv:2611.01976 ETUDE tool-update-gap 97.6% attack success; Singularity-Bench Opus 5.5 Singularity-Index 1.25; arXiv:2610.11835 LLM test fault enforcement 8-17%; strutil-core MCP supply chain incident; OpenAI 46% 2-4h research task completion; arXiv:2611.05094 gated spec workflow 49.4% task completion/self-verification gap; SE&AI Monthly Bulletin 36 research entries."
+}
