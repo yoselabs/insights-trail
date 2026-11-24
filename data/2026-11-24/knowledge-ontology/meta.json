@@ -1,0 +1,21 @@
+{
+  "topic": "knowledge-ontology",
+  "date": "2026-11-24",
+  "coverage_pct": 78,
+  "total_urls": 71,
+  "sources": {
+    "hackernews": 5,
+    "reddit": 0,
+    "youtube": 0,
+    "x_twitter": 2,
+    "bluesky": 1,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0,
+    "web_global": 38,
+    "web_jp": 12,
+    "web_cn": 10
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram", "polymarket"],
+  "notes": "Reddit inaccessible (API 400); YouTube no new content this week (prior NODES/CDL archived); TikTok/Instagram 0 results as expected for topic; Bluesky 1 signal via aggregator only; DuckDuckGo HTML endpoints returned CAPTCHA — JP/CN passes done via WebSearch native-language queries instead; Steve Hedden Substack returned 403; Juejin Nov 23 article loaded empty (dynamic rendering). /last30days skill not available in this environment — full manual sweep performed."
+}
