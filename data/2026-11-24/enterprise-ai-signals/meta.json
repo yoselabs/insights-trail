@@ -1,0 +1,21 @@
+{
+  "topic": "enterprise-ai-signals",
+  "date": "2026-11-24",
+  "coverage_pct": 67,
+  "total_urls": 48,
+  "sources": {
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "hackernews": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 48,
+    "web_jp": 0,
+    "web_cn": 0
+  },
+  "failed_sources": ["last30days_skill", "reddit", "x_twitter", "youtube", "hackernews", "tiktok", "instagram", "bluesky", "polymarket"],
+  "notes": "last30days skill returned 'Unknown skill' for 3rd consecutive run. All research via direct WebSearch + WebFetch. Bluesky reported OK in SOURCE HEALTH but unreachable due to skill failure. JP/CN sweeps not needed per topic prompt. Main new items: CrowdStrike/Zscaler $43.9B, Amazon Decart signed $7.5B, Sierra AI $1.75B/$30B, Microsoft MAI 7 models, Conference Board N=775, Anthropic N=58 enterprise study, Adecco N=40,500, Fitch no-net-decline, Intel IT layoffs. 11 threads retired (>30 days since last seen). 10 new threads added."
+}
