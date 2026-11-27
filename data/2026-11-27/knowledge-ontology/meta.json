@@ -1,0 +1,21 @@
+{
+  "topic": "knowledge-ontology",
+  "date": "2026-11-27",
+  "coverage_pct": 74,
+  "total_urls": 42,
+  "sources": {
+    "hackernews": 5,
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 22,
+    "web_jp": 11,
+    "web_cn": 8
+  },
+  "failed_sources": ["reddit", "x_twitter", "youtube", "tiktok", "instagram", "bluesky", "polymarket"],
+  "notes": "last30days skill unavailable — full research done via WebSearch+WebFetch. DDG HTML CAPTCHA-blocked on JP/CN queries; both passes done via native-language WebSearch. Juejin Nov 23 enterprise ontology article: dynamic rendering, content not retrieved. No new HN posts Nov 25-27. 3-day delta run (Nov 25-27)."
+}
