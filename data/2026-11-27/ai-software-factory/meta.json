@@ -1,0 +1,22 @@
+{
+  "topic": "ai-software-factory",
+  "date": "2026-11-27",
+  "coverage_pct": 78,
+  "total_urls": 56,
+  "sources": {
+    "hackernews": 1,
+    "web_global": 26,
+    "web_jp": 9,
+    "web_cn": 7,
+    "arxiv": 2,
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "bluesky": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0
+  },
+  "failed_sources": ["youtube", "tiktok", "instagram", "polymarket"],
+  "notes": "DuckDuckGo HTML CAPTCHA for JP/CN passes; fell back to WebSearch with native-language queries — coverage good. Bluesky OK per SOURCE HEALTH but no topic-specific posts captured via WebSearch. Reddit/X excluded per rules. /last30days skill not available; replaced with multi-query WebSearch sweep. 11 new threads added; 3 prior threads updated with new facts. No retirements needed (all last_seen within 30-day window)."
+}
