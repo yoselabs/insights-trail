@@ -1,0 +1,25 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-11-27",
+  "coverage_pct": 70,
+  "total_urls": 68,
+  "sources": {
+    "hackernews": 6,
+    "huggingface_daily_papers": 5,
+    "huggingface_trending_papers": 3,
+    "huggingface_trending_models": 5,
+    "github_trending": 0,
+    "techmeme": 0,
+    "reddit": 0,
+    "bluesky": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0,
+    "web_global": 32,
+    "web_jp": 10,
+    "web_cn": 11
+  },
+  "failed_sources": ["reddit", "bluesky_not_swept", "youtube", "tiktok", "instagram", "polymarket", "duckduckgo_html_captcha"],
+  "notes": "last30days skill unavailable (17th consecutive run); DuckDuckGo HTML CAPTCHA-blocked (17th run); JP/CN via native-language WebSearch only; DLP paper PDF 403 (content from IACR news item); Sentinel7/h3 model card restricted; Reddit blocked; Bluesky health OK per SOURCE HEALTH but not swept; Techmeme 0 AI paradigm stories (cloud hacks/SAP dominate); DAWIN and RevFlow newly published with minimal secondary coverage"
+}
