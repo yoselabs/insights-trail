@@ -1,0 +1,21 @@
+{
+  "topic": "open-models-geopolitics",
+  "date": "2026-11-27",
+  "coverage_pct": 82,
+  "total_urls": 56,
+  "sources": {
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "hackernews": 1,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 1,
+    "web_global": 38,
+    "web_jp": 9,
+    "web_cn": 13
+  },
+  "failed_sources": ["youtube", "tiktok", "instagram", "bluesky"],
+  "notes": "last30days skill unavailable; manual WebSearch+WebFetch sweep conducted. Bluesky OK per source health but no on-topic posts surfaced. YouTube not searched. Reddit/X excluded per topic instructions. Strong English + CN coverage; JP solid on Nvidia/Huang; light on JP model-specific analysis. MOFCOM final catalogue not yet published. Nvidia post-reinstatement China chip policy unclear."
+}
