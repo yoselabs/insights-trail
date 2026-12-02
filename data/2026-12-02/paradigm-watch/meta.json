@@ -1,0 +1,23 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-12-02",
+  "coverage_pct": 78,
+  "total_urls": 52,
+  "sources": {
+    "hackernews": 30,
+    "huggingface": 15,
+    "github_trending": 11,
+    "techmeme": 10,
+    "web_global": 27,
+    "web_jp": 5,
+    "web_cn": 8,
+    "bluesky": 2,
+    "reddit": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram", "polymarket", "duckduckgo_html_jp", "duckduckgo_html_cn", "bluesky_content"],
+  "notes": "Reddit blocked (Claude Code env). DuckDuckGo HTML endpoints returned CAPTCHA; JP/CN covered via WebSearch + direct hub fetches instead. Bluesky posts identified but content unavailable via WebFetch (profile-only returns). YouTube/TikTok/Instagram not swept — paradigm-watch primarily text/research surface. bluesky=OK per SOURCE HEALTH but fetch failed. TESS2 Bluesky posts identified as Feb 2025 paper re-promotion, not new. 2 new threads (levin-platonic-space-hypothesis, cellgemma-llm-cellular-perturbation), 3 updated threads (dlp-subexponential-conditional, frontis-ma1-recursive-ml-self-improvement, world-model-race)."
+}
