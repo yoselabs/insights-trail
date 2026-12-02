@@ -1,0 +1,22 @@
+{
+  "topic": "ai-software-factory",
+  "date": "2026-12-02",
+  "coverage_pct": 78,
+  "total_urls": 87,
+  "sources": {
+    "hackernews": 3,
+    "web_global": 48,
+    "web_jp": 12,
+    "web_cn": 7,
+    "arxiv": 15,
+    "reddit": 0,
+    "twitter": 0,
+    "youtube": 0,
+    "bluesky": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0
+  },
+  "failed_sources": [],
+  "notes": "AWS re:Invent Dec 1 cluster dominant (Ergo, Greenlight, Project C2). DuckDuckGo HTML CAPTCHA blocked; JP/CN reached via native-language WebSearch (Qiita, Zenn, CSDN, Juejin effective). Bluesky OK per SOURCE HEALTH but no on-topic signal. Reddit/X/YouTube not crawled per topic scope. ArXiv Dec 2026 papers partially covered via search; direct listing crawl not performed. Coverage ~78%."
+}
