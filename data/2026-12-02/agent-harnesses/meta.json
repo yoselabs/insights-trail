@@ -1,0 +1,23 @@
+{
+  "topic": "agent-harnesses",
+  "date": "2026-12-02",
+  "coverage_pct": 82,
+  "total_urls": 58,
+  "sources": {
+    "hackernews": 5,
+    "web_global": 50,
+    "web_jp": 10,
+    "web_cn": 8,
+    "github_trending": 15,
+    "arxiv": 1,
+    "reddit": 0,
+    "twitter": 0,
+    "bluesky": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0
+  },
+  "failed_sources": [],
+  "notes": "DuckDuckGo HTML endpoint returned CAPTCHA for both JP and CN passes; fell back to WebSearch with native-language queries. Bluesky OK but no agent-specific posts captured. Major stories: Cursor→Grok Build rebrand, Anthropic Skills over MCP public beta, Amazon Ergo + AgentCore, Devin Bots, git-harness arXiv, cluster of multi-harness aggregator tools (Mash/Cerium/Mizan/Harness Relay). JP community active with harness-engineering year reviews and new skills. CN community covered Grok Build and MCP+Skills widely."
+}
