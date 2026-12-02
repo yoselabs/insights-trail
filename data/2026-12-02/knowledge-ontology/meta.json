@@ -1,0 +1,22 @@
+{
+  "topic": "knowledge-ontology",
+  "date": "2026-12-02",
+  "coverage_pct": 72,
+  "total_urls": 92,
+  "sources": {
+    "web_global": 70,
+    "web_jp": 10,
+    "web_cn": 10,
+    "hackernews": 6,
+    "youtube": 5,
+    "arxiv": 5,
+    "reddit": 0,
+    "twitter": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "tiktok": 0,
+    "instagram": 0
+  },
+  "failed_sources": ["last30days_skill", "duckduckgo_html_jp", "duckduckgo_html_cn"],
+  "notes": "/last30days skill unavailable; research done manually via WebSearch+WebFetch. DuckDuckGo HTML blocked by CAPTCHA for JP/CN — replaced with native-language WebSearch. Bluesky reported OK but no topic-specific posts found. 5 new threads (AWS Context GA, Olympia Summit paper, NVIDIA v1.3.0, TransMem, agentic-graphrag). 6 updates. 88 prior threads carried forward."
+}
