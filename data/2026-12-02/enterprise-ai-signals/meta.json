@@ -1,0 +1,21 @@
+{
+  "topic": "enterprise-ai-signals",
+  "date": "2026-12-02",
+  "coverage_pct": 57,
+  "total_urls": 48,
+  "sources": {
+    "reddit": 0,
+    "hackernews": 0,
+    "youtube": 0,
+    "x_twitter": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 48,
+    "web_jp": 0,
+    "web_cn": 0
+  },
+  "failed_sources": ["last30days_skill", "reddit", "hackernews", "youtube", "tiktok", "instagram"],
+  "notes": "last30days skill unavailable this run; all coverage from direct WebSearch + WebFetch. JP/CN sweeps skipped per topic instructions. bluesky=OK per SOURCE HEALTH but returned 0 enterprise AI signal items. Skill failure is the main coverage gap — web-only pass captures primary sources and official announcements well but misses community commentary on Reddit/HN. 48 web sources captured covering: SAP 10K update, Gemini pricing live Dec 1, Aries Global $500M new, RAISE/Burning Glass workforce study new, Visier performative adoption new, Gartner SG&A warning new, plus all prior-period ongoing threads verified."
+}
