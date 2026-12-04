@@ -1,0 +1,23 @@
+{
+  "topic": "ai-software-factory",
+  "date": "2026-12-04",
+  "coverage_pct": 74,
+  "total_urls": 52,
+  "sources": {
+    "hackernews": 2,
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 28,
+    "web_jp": 9,
+    "web_cn": 8,
+    "arxiv": 6,
+    "lesswrong": 1
+  },
+  "failed_sources": ["youtube", "tiktok", "instagram", "bluesky"],
+  "notes": "DuckDuckGo HTML endpoint CAPTCHA blocked; JP/CN coverage via native-language WebSearch (Qiita, Zenn, Juejin, CSDN, Zhihu). 2 Zhihu pages returned 403. arXiv:2611.23281 PDF not parseable. All other sources healthy. Bluesky SOURCE HEALTH OK but no on-topic signal. Reddit/X excluded per topic scope."
+}
