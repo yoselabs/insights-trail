@@ -1,0 +1,21 @@
+{
+  "topic": "open-models-geopolitics",
+  "date": "2026-12-04",
+  "coverage_pct": 72,
+  "total_urls": 71,
+  "sources": {
+    "hackernews": 4,
+    "bluesky": 0,
+    "polymarket": 1,
+    "web_global": 48,
+    "web_jp": 9,
+    "web_cn": 14,
+    "reddit": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "x_twitter": 0
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram", "x_twitter", "last30days_skill"],
+  "notes": "last30days skill unavailable; manual sweep performed. Reddit inaccessible (HTTP 400 domain block). DuckDuckGo HTML CAPTCHAed; JP/CN pass used native-language WebSearch + site: filters instead. Zhihu direct fetch blocked (403); content via search aggregation. Strong coverage on web/HN/CN/JP hubs. Bluesky present but no high-engagement on-topic posts captured Dec 4. bluesky=OK per SOURCE HEALTH but zero topic-relevant posts found. Key new events: Qwen4-35B-A3B open-weight release (Apache 2.0), MiniMax M4 launch, Jensen Huang Senate testimony chip smuggling admission, Tim Scott NDAA chip bill sign-off, DeepSeek DeepInfer Ascend open-source, GLM-5.4 Mistral Cloud day-zero, China Telecom Xing4.1 (285B Ascend)."
+}
