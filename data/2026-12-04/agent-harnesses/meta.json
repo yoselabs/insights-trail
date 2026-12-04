@@ -1,0 +1,23 @@
+{
+  "topic": "agent-harnesses",
+  "date": "2026-12-04",
+  "coverage_pct": 83,
+  "total_urls": 98,
+  "sources": {
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "hackernews": 3,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 70,
+    "web_jp": 12,
+    "web_cn": 8,
+    "github_trending": 20,
+    "arxiv": 1
+  },
+  "failed_sources": ["tiktok", "instagram", "youtube", "bluesky"],
+  "notes": "last30days skill unavailable (Unknown skill: last30days); manual multi-platform sweep performed via WebSearch + WebFetch. DuckDuckGo HTML endpoint returned CAPTCHA for JP/CN passes; fell back to native-language WebSearch. bluesky=OK per SOURCE HEALTH but no harness-specific Bluesky posts surfaced. Reddit/X excluded per instructions. Strong coverage on GitHub/arXiv/news; thin on social video platforms."
+}
