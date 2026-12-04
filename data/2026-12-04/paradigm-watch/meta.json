@@ -1,0 +1,23 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-12-04",
+  "coverage_pct": 78,
+  "total_urls": 65,
+  "sources": {
+    "hackernews": 11,
+    "huggingface": 9,
+    "github_trending": 6,
+    "techmeme": 8,
+    "web_global": 28,
+    "web_jp": 3,
+    "web_cn": 7,
+    "reddit": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram"],
+  "notes": "DuckDuckGo HTML CAPTCHA (same as 2026-12-02 run); JP/CN via WebSearch + direct fetch. Reddit blocked. Bluesky OK per health check but no paradigm-watch posts visible. Last30days skill unavailable; manual sweep performed. 6 threads updated, 36 carried forward as ongoing."
+}
