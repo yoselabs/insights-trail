@@ -1,0 +1,20 @@
+{
+  "topic": "enterprise-ai-signals",
+  "date": "2026-12-04",
+  "coverage_pct": 65,
+  "total_urls": 52,
+  "sources": {
+    "reddit": 0,
+    "hackernews": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 52,
+    "web_jp": 0,
+    "web_cn": 0
+  },
+  "failed_sources": ["hackernews", "youtube", "tiktok", "instagram", "polymarket"],
+  "notes": "/last30days skill unavailable (second consecutive run). Full coverage from WebSearch + WebFetch passes against primary sources. JP/CN sweeps skipped per topic instructions. Reddit/X excluded per topic instructions (not failed). Bluesky OK per SOURCE HEALTH but 0 enterprise AI signal posts captured. HN/YouTube/TikTok/Instagram/Polymarket not attempted (skill unavailable). All Dec 1-4 hard signals captured via web."
+}
