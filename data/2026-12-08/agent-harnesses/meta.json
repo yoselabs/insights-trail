@@ -1,0 +1,22 @@
+{
+  "topic": "agent-harnesses",
+  "date": "2026-12-08",
+  "coverage_pct": 85,
+  "total_urls": 75,
+  "sources": {
+    "hackernews": 4,
+    "web_global": 54,
+    "web_jp": 12,
+    "web_cn": 9,
+    "github": 10,
+    "reddit": 0,
+    "twitter": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0
+  },
+  "failed_sources": ["youtube", "tiktok", "instagram", "bluesky_signal", "duckduckgo_html"],
+  "notes": "DuckDuckGo HTML endpoint returned CAPTCHA for both JP and CN passes; fell back to WebSearch. Bluesky OK per SOURCE HEALTH but no harness-specific posts surfaced. No Polymarket markets active on this topic. Major new: Hermes v1.0.0 Olympus (Dec 8), Copilot Fusion GA (Dec 7), Interoperable Context Initiative (Dec 7), CodeRabbit v2 (Dec 7), HuggingFace harness adapters, ZeroClaw v0.9.0, ext eBPF-inspired harness, OpenAI Agents SDK alpha.4/5, Show HN cluster Dec 8 (Lichen/CheeseDB/Hark/TrayHawk/Frostbyte)."
+}
