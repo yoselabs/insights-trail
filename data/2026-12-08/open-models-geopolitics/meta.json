@@ -1,0 +1,21 @@
+{
+  "topic": "open-models-geopolitics",
+  "date": "2026-12-08",
+  "coverage_pct": 72,
+  "total_urls": 92,
+  "sources": {
+    "hackernews": 2,
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 1,
+    "web_en": 55,
+    "web_jp": 14,
+    "web_cn": 18
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram", "duckduckgo_html_jp", "duckduckgo_html_cn"],
+  "notes": "last30days skill not found in repo; JP/CN DuckDuckGo HTML blocked by CAPTCHA — fell back to WebSearch with native-language queries + site: filters. Reddit inaccessible (HTTP 400). X excluded per instructions. Social media scrapers unavailable. Coverage strong on web/HN/JP/CN hubs; weak on social platforms."
+}
