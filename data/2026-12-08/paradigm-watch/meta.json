@@ -1,0 +1,23 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-12-08",
+  "coverage_pct": 80,
+  "total_urls": 76,
+  "sources": {
+    "hackernews": 9,
+    "huggingface": 11,
+    "github_trending": 8,
+    "techmeme": 7,
+    "web_global": 42,
+    "web_jp": 8,
+    "web_cn": 10,
+    "reddit": 0,
+    "bluesky": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram", "bluesky", "polymarket"],
+  "notes": "DuckDuckGo HTML CAPTCHA blocked JP/CN queries (3rd consecutive run); JP/CN coverage via WebSearch + direct fetches; openrouter.ai State of AI 2026 returned 404; NYT/Bloomberg ECC disclosure articles blocked from full text fetch but metadata retrieved from search; last30days skill unavailable — full sweep done manually via WebFetch+WebSearch; bluesky=OK per SOURCE HEALTH but no paradigm-watch content found"
+}
