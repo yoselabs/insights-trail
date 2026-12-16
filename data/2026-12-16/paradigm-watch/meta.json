@@ -1,0 +1,23 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-12-16",
+  "coverage_pct": 82,
+  "total_urls": 71,
+  "sources": {
+    "hackernews": 20,
+    "huggingface_papers": 9,
+    "github_trending": 6,
+    "techmeme": 15,
+    "web_global": 36,
+    "web_jp": 7,
+    "web_cn": 15,
+    "bluesky": 0,
+    "reddit": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram"],
+  "notes": "DuckDuckGo HTML CAPTCHA (consistent with all prior runs); JP/CN via WebSearch + direct fetches. SemiAnalysis Jalapeno primary page 404; Google Lyria 4 blog 404; Zhihu 2 articles 403. Papers With Code redirects to HF Papers. Bluesky OK but no paradigm-watch signals surfaced. 8 new+update threads; 44 ongoing threads carried forward."
+}
