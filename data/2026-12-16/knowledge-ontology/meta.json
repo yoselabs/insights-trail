@@ -1,0 +1,20 @@
+{
+  "topic": "knowledge-ontology",
+  "date": "2026-12-16",
+  "coverage_pct": 78,
+  "total_urls": 56,
+  "sources": {
+    "hackernews": 4,
+    "reddit": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 36,
+    "web_jp": 7,
+    "web_cn": 7
+  },
+  "failed_sources": ["bluesky_no_results", "reddit_excluded", "youtube", "tiktok", "instagram"],
+  "notes": "bluesky=OK per SOURCE HEALTH but no on-topic posts found; Reddit excluded per run instructions; DuckDuckGo HTML endpoint returned CAPTCHA so JP/CN done via WebSearch native-language queries + targeted WebFetch; /last30days skill not available in this environment — full manual sweep performed; RAGFlow PR #21413 status uncertain; Neo4j Relate hackathon winners not yet announced (Dec 17)"
+}
