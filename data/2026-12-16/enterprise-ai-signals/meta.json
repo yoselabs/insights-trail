@@ -1,0 +1,21 @@
+{
+  "topic": "enterprise-ai-signals",
+  "date": "2026-12-16",
+  "coverage_pct": 75,
+  "total_urls": 85,
+  "sources": {
+    "reddit": 0,
+    "hackernews": 0,
+    "youtube": 0,
+    "x_twitter": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 85,
+    "web_jp": 0,
+    "web_cn": 0
+  },
+  "failed_sources": ["last30days_skill"],
+  "notes": "last30days skill unavailable; research conducted via manual WebSearch + WebFetch. JP/CN sweeps excluded per topic instructions. Social platform sweeps (Reddit, HN, Bluesky, YouTube, TikTok, Instagram) not conducted — skill is the normal vehicle for those. Primary window: Dec 9-16. Major new signals: Bain M&A $466B/14% AI, EY N=21500 (95% adoption/35% redesigned), Wipro N=1241 (25% transformed), AWS SMB N=3183 (52% 6-mo payback), Outreach N=500 B2B buyer trust, Exa $500M/$7B + Rogo $400M/$3.75B + ~$2.3B Dec 7-13 agent funding, Magic alignment pivot, Spinny/BI AI-cited cuts, MSFT buyout <5% acceptance, Databricks $232B talks, GPT-6.3 Astra flat pricing, Gemini Flash +100% Jan 1."
+}
