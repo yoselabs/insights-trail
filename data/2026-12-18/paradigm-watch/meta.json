@@ -1,0 +1,24 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-12-18",
+  "coverage_pct": 83,
+  "total_urls": 67,
+  "sources": {
+    "hackernews": 24,
+    "huggingface": 48,
+    "github_trending": 13,
+    "techmeme": 15,
+    "web_global": 32,
+    "web_jp": 6,
+    "web_cn": 7,
+    "reddit": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "paperswithcode": 0
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram"],
+  "notes": "DuckDuckGo HTML CAPTCHA for JP/CN (consistent, all prior runs); pi.website 429; cn.dataconomy.com 403; Papers With Code redirects to HF Papers; Reddit blocked; Bluesky OK but no signals surfaced. 9 paradigm-watch findings: 3 new threads, 6 updates to prior threads. No retirements (oldest last_seen 2026-11-20, within 30-day window)."
+}
