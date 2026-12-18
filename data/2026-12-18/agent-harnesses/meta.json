@@ -1,0 +1,22 @@
+{
+  "topic": "agent-harnesses",
+  "date": "2026-12-18",
+  "coverage_pct": 82,
+  "total_urls": 63,
+  "sources": {
+    "hackernews": 3,
+    "web_global": 48,
+    "web_jp": 8,
+    "web_cn": 7,
+    "github_trending": 3,
+    "youtube": 2,
+    "reddit": 0,
+    "twitter": 0,
+    "bluesky": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0
+  },
+  "failed_sources": ["reddit", "bluesky_content", "tiktok", "instagram"],
+  "notes": "Reddit domain inaccessible to web agent; Bluesky profile pages returned but no post content extractable; DuckDuckGo HTML endpoint hit CAPTCHA for JP/ZH passes, fell back to native-language WebSearch (adequate coverage); YouTube WebFetch returned only footers, metadata not extracted. Strong coverage of release notes, arXiv, JP Qiita/Zenn, CN agents-radar. 63 unique URLs across all passes."
+}
