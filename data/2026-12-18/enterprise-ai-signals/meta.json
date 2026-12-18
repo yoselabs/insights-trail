@@ -1,0 +1,21 @@
+{
+  "topic": "enterprise-ai-signals",
+  "date": "2026-12-18",
+  "coverage_pct": 78,
+  "total_urls": 62,
+  "sources": {
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "hackernews": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 62,
+    "web_jp": 0,
+    "web_cn": 0
+  },
+  "failed_sources": ["last30days_skill"],
+  "notes": "last30days skill unavailable; research via manual WebSearch + WebFetch only. Social platforms (Reddit, HN, Bluesky, TikTok, Instagram) not swept. JP/CN sweeps excluded per topic instructions. Morgan Stanley survey primary URL timed out; data sourced from two independent secondary sources. Dec 18 content not yet indexed at research time; Dec 16-17 is effective coverage window. Key new findings: OpenAI Enterprise Signals 8.1x frontier gap + 76% agent tokens; Databricks $4B/$236B closed; Wing VC N=129 Anthropic 56% spend share; Cyera $1B agent security; Vanta 16% layoffs; Broadcom AI chips $22.3B Q4."
+}
