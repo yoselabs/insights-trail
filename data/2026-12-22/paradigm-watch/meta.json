@@ -1,0 +1,24 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-12-22",
+  "coverage_pct": 82,
+  "total_urls": 71,
+  "sources": {
+    "hackernews": 60,
+    "huggingface_papers_daily": 20,
+    "huggingface_papers_trending": 29,
+    "github_trending": 10,
+    "techmeme": 10,
+    "web_global": 50,
+    "web_jp": 5,
+    "web_cn": 10,
+    "reddit": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram", "duckduckgo_html_jp", "duckduckgo_html_cn"],
+  "notes": "Reddit blocked; DuckDuckGo HTML CAPTCHA (consistent Dec 2-22); JP/CN via WebSearch + direct fetches; 36kr.com blocked by Volcano Engine security gate; Navier-Stokes item from Sept 8 2026 surfaced via Dec 20/22 coverage; bluesky=OK but no signals; last30days skill unavailable - full manual sweep performed"
+}
