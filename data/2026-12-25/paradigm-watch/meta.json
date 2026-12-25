@@ -1,0 +1,24 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-12-25",
+  "coverage_pct": 78,
+  "total_urls": 71,
+  "sources": {
+    "hackernews": 10,
+    "huggingface_daily": 10,
+    "huggingface_trending": 29,
+    "github_trending": 14,
+    "techmeme": 9,
+    "web_global": 30,
+    "web_jp": 5,
+    "web_cn": 12,
+    "reddit": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram", "duckduckgo_html_jp", "duckduckgo_html_cn"],
+  "notes": "DuckDuckGo HTML CAPTCHA consistent Dec 2-25; Reddit blocked; JP/CN via WebSearch + direct; LLaVA-OV2.5 upvote discrepancy (1310 vs 29) — used 29; EIM-1 incident Dec 17-19 not in prior threads (Dec 22 run missed it); bluesky=OK no signals; Papers With Code redirects to HF"
+}
