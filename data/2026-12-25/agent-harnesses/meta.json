@@ -1,0 +1,21 @@
+{
+  "topic": "agent-harnesses",
+  "date": "2026-12-25",
+  "coverage_pct": 78,
+  "total_urls": 112,
+  "sources": {
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "hackernews": 15,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_global": 86,
+    "web_jp": 10,
+    "web_cn": 8
+  },
+  "failed_sources": ["zhihu_403", "juejin_js_gated"],
+  "notes": "Bluesky OK per SOURCE HEALTH but not swept this run. Zhihu returned 403 on 3 key articles. HN direct fetch 429 — used gitstock mirrors. Juejin article on MCP Events JS-gated. DeepSeek Harness rc.5 macOS build released same day (Dec 25). Strong coverage on NVIDIA NOCA, Hermes 1.1.0, CC v2.1.353+inter-project, ZeroClaw fixes, aw WASM harness. JP Qiita/Zenn/note well-covered. CN coverage partial due to Zhihu 403."
+}
