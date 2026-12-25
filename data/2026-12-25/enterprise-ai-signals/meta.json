@@ -1,0 +1,21 @@
+{
+  "topic": "enterprise-ai-signals",
+  "date": "2026-12-25",
+  "coverage_pct": 65,
+  "total_urls": 62,
+  "sources": {
+    "hackernews": 4,
+    "web_global": 42,
+    "reddit": 0,
+    "twitter_x": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_jp": 0,
+    "web_cn": 0
+  },
+  "failed_sources": ["last30days_skill", "reddit", "twitter_x", "youtube", "tiktok", "instagram", "bluesky"],
+  "notes": "last30days skill unavailable; replaced with manual WebSearch+WebFetch. Social platforms (Reddit, X, Bluesky, TikTok, Instagram, YouTube) not covered. JP/CN sweeps intentionally skipped per topic instructions. Two primary sources (Axios, economy.ac) returned 403; covered via secondary aggregation. Coverage estimate 65% reflects absence of social layer."
+}
