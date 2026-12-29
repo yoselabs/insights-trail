@@ -1,0 +1,21 @@
+{
+  "topic": "enterprise-ai-signals",
+  "date": "2026-12-29",
+  "coverage_pct": 65,
+  "total_urls": 71,
+  "sources": {
+    "hackernews": 2,
+    "reddit": 0,
+    "twitter": 0,
+    "bluesky": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0,
+    "web_global": 69,
+    "web_jp": 0,
+    "web_cn": 0
+  },
+  "failed_sources": ["last30days_skill"],
+  "notes": "last30days skill unavailable (Unknown skill error); replaced with direct WebSearch+WebFetch. Social platforms (Reddit/X/Bluesky/TikTok/Instagram/YouTube) not covered — excluded per topic or not checked. JP/CN sweeps intentionally skipped per topic instructions. SAP 10K layoffs still unconfirmed. Holiday week suppresses corporate announcements. McKinsey Dec 2026 TMT survey (N=334) and Deloitte State of AI primary reports gated; numbers from coverage. Bluesky OK per SOURCE HEALTH but no substantive enterprise AI signal posts found."
+}
