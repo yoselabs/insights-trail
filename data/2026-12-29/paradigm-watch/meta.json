@@ -1,0 +1,25 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2026-12-29",
+  "coverage_pct": 78,
+  "total_urls": 71,
+  "sources": {
+    "hackernews": 8,
+    "huggingface_papers_daily": 47,
+    "huggingface_papers_trending": 29,
+    "github_trending": 11,
+    "techmeme": 5,
+    "web_global": 24,
+    "web_jp": 8,
+    "web_cn": 10,
+    "reddit": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "x_twitter": 0
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram", "duckduckgo_html_jp", "duckduckgo_html_cn"],
+  "notes": "DuckDuckGo HTML CAPTCHA consistent since Dec 2; Reddit blocked; JP/CN via WebSearch only; bluesky=OK no signals; skill last30days unavailable, manual sweep performed; Marlin-4B eval caveat: B=512 bounded thinking vs 2048 baselines"
+}
