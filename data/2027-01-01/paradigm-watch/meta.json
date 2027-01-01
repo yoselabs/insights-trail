@@ -1,0 +1,25 @@
+{
+  "topic": "paradigm-watch",
+  "date": "2027-01-01",
+  "coverage_pct": 78,
+  "total_urls": 58,
+  "sources": {
+    "hackernews": 5,
+    "huggingface_papers_daily": 3,
+    "huggingface_papers_trending": 5,
+    "github_trending": 0,
+    "techmeme": 2,
+    "web_global": 30,
+    "web_jp": 5,
+    "web_cn": 7,
+    "bluesky": 0,
+    "reddit": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "polymarket": 0,
+    "x_twitter": 0
+  },
+  "failed_sources": ["reddit", "youtube", "tiktok", "instagram", "duckduckgo_jp_captcha", "duckduckgo_cn_captcha"],
+  "notes": "DuckDuckGo HTML CAPTCHA consistent Dec 2–Jan 1; JP/CN via WebSearch + direct fetches. Reddit blocked. River-1-Base (1025 HN pts) is main new finding. CN/JP coverage of River-1-Base expected Jan 2-3 — not yet indexed. Bluesky OK per SOURCE HEALTH, no paradigm signals."
+}
