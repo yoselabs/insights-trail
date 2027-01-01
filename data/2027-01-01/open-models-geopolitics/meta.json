@@ -1,0 +1,29 @@
+{
+  "topic": "open-models-geopolitics",
+  "date": "2027-01-01",
+  "coverage_pct": 68,
+  "total_urls": 83,
+  "sources": {
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "hackernews": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 2,
+    "web_global": 62,
+    "web_jp": 7,
+    "web_cn": 14
+  },
+  "failed_sources": [
+    "last30days_skill",
+    "bluesky_structured",
+    "hackernews",
+    "duckduckgo_html_jp",
+    "duckduckgo_html_cn",
+    "zhihu_direct",
+    "scmp_direct"
+  ],
+  "notes": "last30days skill unavailable — direct WebSearch/WebFetch substituted. DuckDuckGo HTML endpoint returned CAPTCHA for both JP and CN passes; fell back to native-language WebSearch. SCMP 403; Zhihu 403. Social media pass (Reddit/HN/TikTok/Instagram) largely missing. Major new findings: ECMA took effect Jan 1; GLM-5.4 open weights Dec 23; Mistral 5 Flash+Nano Dec 17; Kimi K3.2 Flash Dec 22; China rare earth threat; Huawei Ascend 960DT on track Q1 2027. Chinese coverage strong: CSDN, Juejin, Smzdm, Huxiu, VOA Chinese, Sohu, Eastmoney, 21 Caijing. Japanese coverage: Qiita, Gihyo.jp, PC Watch, Livedoor, GIGAZINE, Hashout."
+}
