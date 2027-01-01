@@ -1,0 +1,21 @@
+{
+  "topic": "agent-harnesses",
+  "date": "2027-01-01",
+  "coverage_pct": 78,
+  "total_urls": 99,
+  "sources": {
+    "hackernews": 2,
+    "web_global": 77,
+    "web_jp": 9,
+    "web_cn": 8,
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0
+  },
+  "failed_sources": [],
+  "notes": "DuckDuckGo HTML endpoint blocked by CAPTCHA for JP/CN passes; used native-language WebSearch instead (adequate coverage). Reddit excluded per instructions. Bluesky OK per health check but no harness signal captured. YouTube not queried. Self-reported benchmarks for omega/jcode not independently verified. ProjectDiscovery incident: initial CSA report only (same-day incident). Oppi benchmark likely inflated (optimized on leaderboard trajectories). MCP Marketplace reports 99,075 servers checked as of Jan 1."
+}
