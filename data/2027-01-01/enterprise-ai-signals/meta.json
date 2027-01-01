@@ -1,0 +1,21 @@
+{
+  "topic": "enterprise-ai-signals",
+  "date": "2027-01-01",
+  "coverage_pct": 65,
+  "total_urls": 63,
+  "sources": {
+    "hackernews": 1,
+    "web_global": 62,
+    "reddit": 0,
+    "x_twitter": 0,
+    "youtube": 0,
+    "tiktok": 0,
+    "instagram": 0,
+    "bluesky": 0,
+    "polymarket": 0,
+    "web_jp": 0,
+    "web_cn": 0
+  },
+  "failed_sources": [],
+  "notes": "last30days skill unavailable; replaced with direct WebSearch + WebFetch. Social: Reddit/X excluded per topic scope; Bluesky OK but no enterprise AI signal posts found. JP/CN sweeps intentionally skipped per topic instructions. Holiday week (Jan 1) suppressed corporate announcements. New threads: anthropic-working-with-ai-58cos, kpmg-ai-governance-dec2026, forrester-outcome-economy-2027, ai-state-regs-jan2027, ibm-client-zero-4000-agents. Updates: salesforce Q3 FY2027 AWUs, OpenAI ARR miss, Gemini Flash live price doubling, hyperscaler capex finalized, SAP layoff timeline."
+}
